@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" ry="112" fill="#d1242f"/>
+  <!-- Жирная чёткая D: толстый шток + ровная чаша -->
+  <path fill="#ffffff" fill-rule="evenodd" d="
+    M96 80
+    H276
+    C398 80 448 152 448 256
+    C448 360 398 432 276 432
+    H96
+    Z
+    M212 160
+    V352
+    H264
+    C324 352 356 314 356 256
+    C356 198 324 160 264 160
+    Z"/>
+</svg>
