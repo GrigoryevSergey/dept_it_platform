@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When everything got on your nerves… — Part 3. Reliability and life after routine — When everything got on your nerves…</title>
+<meta name="description" content="English version of Part 3 of the story about building a single IT portal.">
+<meta name="author" content="IT specialist">
+<meta name="theme-color" content="#d1242f">
+<link rel="canonical" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3-en.html">
+<link rel="alternate" hreflang="ru" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3.html"><link rel="alternate" hreflang="en" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3-en.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="When everything got on your nerves… — Part 3. Reliability and life after routine — When everything got on your nerves…">
+<meta property="og:description" content="English version of Part 3 of the story about building a single IT portal.">
+<meta property="og:url" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3-en.html">
+<meta property="og:image" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png">
+<meta property="og:site_name" content="When everything got on your nerves…">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="When everything got on your nerves… — Part 3. Reliability and life after routine — When everything got on your nerves…">
+<meta name="twitter:description" content="English version of Part 3 of the story about building a single IT portal.">
+<meta name="twitter:image" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png">
+<link rel="alternate" type="application/rss+xml" title="When everything got on your nerves…" href="feed-en.xml">
+<link rel="icon" type="image/svg+xml" href="assets/platform-logo.svg">
+<link rel="stylesheet" href="assets/story.css">
+<script>try{var z=localStorage.getItem('kogda-zoom'); if(z) document.documentElement.style.setProperty('--page-zoom', z);}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When everything got on your nerves… — Part 3. Reliability and life after routine — When everything got on your nerves…", "description": "English version of Part 3 of the story about building a single IT portal.", "inLanguage": "en", "author": {"@type": "Person", "name": "IT specialist"}, "publisher": {"@type": "Organization", "name": "When everything got on your nerves…"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3-en.html", "image": "https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
+
+</head>
+<body>
+<div class="progress"><span id="progressBar"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="en.html"><img src="assets/platform-logo.svg" alt="Logo"><span>When everything got on your nerves…</span></a>
+    <nav class="site-nav"><a class="nav-link" href="en.html">Home</a><a class="nav-link" href="part1-en.html">Part 1</a><a class="nav-link" href="part2-en.html">Part 2</a><a class="nav-link active" href="part3-en.html">Part 3</a><a class="nav-link" href="index.html">Русский</a><div class="font-controls" role="group" aria-label="Font size">
+      <button type="button" class="font-btn" data-font="dec" title="Smaller text">A−</button>
+      <button type="button" class="font-btn" data-font="reset" title="Default size">A</button>
+      <button type="button" class="font-btn" data-font="inc" title="Larger text">A+</button>
+    </div></nav>
+  </div>
+</header>
+<div class="wrap page-wrap">
+<div class="pub-layout"><aside class="pub-toc"><div class="toc-title">Contents</div><ol><li><a href="#chapter-1-a-day-in-the-new-life">Chapter 1. A Day in the New Life</a></li><li><a href="#chapter-2-security-by-default">Chapter 2. Security by Default</a></li><li><a href="#chapter-3-reliability-and-recovery">Chapter 3. Reliability and Recovery</a></li><li><a href="#chapter-4-installation-updates-and-operations">Chapter 4. Installation, Updates, and Operations</a></li><li><a href="#chapter-5-numbers-facts-and-what-i-learned">Chapter 5. Numbers, Facts, and What I Learned</a></li><li><a href="#chapter-6-if-you-recognized-yourself">Chapter 6. If You Recognized Yourself</a></li></ol></aside><div class="pub-main"><article class="story en">
+<h1 id="when-everything-got-on-your-nerves-part-3-reliability-and-life-after-routine">When everything got on your nerves… — Part 3. Reliability and life after routine</h1>
+<div class="pub-meta"><span>Author: IT specialist</span><span>15 December 2026</span><span>≈ 14 min read</span></div>
+<div class="callout note"><div class="callout-title">ℹ️ <strong>A Note for Readers</strong></div><div class="callout-body">The data in the examples, tables, and screenshots is simulated (fictional) so as not to violate security policies. Any resemblance to actual data is coincidental.</div></div>
+<p><em>Security, backups, recovery, installation, numbers, and the main takeaway of the whole story.</em></p>
+<p>Any platform is easy to show in a demo and hard to run in production. This third part is about what makes a tool reliable: security, data protection, backups, recovery, installation, updates, and what an ordinary day looks like once there is less routine. And about what to do if you recognized yourself in this story.</p>
+<h2 id="part-contents">Part Contents</h2>
+<ol><li>Chapter 1. A Day in the New Life</li><li>Chapter 2. Security by Default</li><li>Chapter 3. Reliability and Recovery</li><li>Chapter 4. Installation, Updates, and Operations</li><li>Chapter 5. Numbers, Facts, and What I Learned</li><li>Chapter 6. If You Recognized Yourself</li></ol>
+<p><a href="en.html">← Collection index</a></p>
+<hr>
+<h2 id="chapter-1-a-day-in-the-new-life">Chapter 1. A Day in the New Life</h2>
+<p>Let&#x27;s start not with features but with a feeling. What changes when all systems live in one place and some of the routine is handed over to automation? Morning no longer begins with the question, &quot;What did I forget to check?&quot; It begins with a short message that already contains the most important part.</p>
+<figure><img src="screenshots/p3_day.png" alt="A day in the life: from the morning digest to the overnight automation. " loading="lazy"></figure>
+<p><em>A day in the life: from the morning digest to the overnight automation. </em></p>
+<p>8:50 a.m. — a digest arrives in Telegram. The nightly backups ran, one device didn&#x27;t respond, and two devices have outdated firmware. There&#x27;s no need to open a dozen consoles: the message already contains the gist and a link to the report. At nine — a single login to the main platform. Only the tiles allowed for your permission group are visible. Then the day moves from task to task: review the audit report, respond to a password request, investigate a login event, check what the nightly DLP agent moved, ask the AI assistant about an incident.</p>
+<p>By evening, nobody remembers how many times they had to switch between windows, because there were no switches at all. At night the platform itself captures configurations, checks sources, assembles an archive, and sends the result. This isn&#x27;t a fantasy — it&#x27;s a description of how already-implemented mechanisms work once you enable and configure them.</p>
+<p>Below is a &quot;before&quot; and &quot;after&quot; comparison based on the author&#x27;s estimates. It is not a performance measurement or an efficiency report for any particular organization: the values are given as an illustrative picture of where time usually goes and where it comes back from. All numbers are arbitrary.</p>
+<figure><img src="screenshots/p3_before_after.png" alt="&quot;Before&quot; and &quot;after&quot; comparison: rough estimates of working habits, not a promise of metrics." loading="lazy"></figure>
+<p><em>&quot;Before&quot; and &quot;after&quot; comparison: rough estimates of working habits, not a promise of metrics.</em></p>
+<div class="callout important"><div class="callout-title">❗ <strong>The Main Change</strong></div><div class="callout-body">What changed wasn&#x27;t the number of buttons but the number of context switches. A person stopped being an &quot;integration bus&quot; between systems and became a specialist who makes decisions again.</div></div>
+<hr>
+<h2 id="chapter-2-security-by-default">Chapter 2. Security by Default</h2>
+<p>A platform with rights over devices, accounts, and logs is a tempting target. That&#x27;s why security was designed not as a set of extra settings &quot;for the paranoid&quot; but as part of the core. Below are the four layers of protection that work together.</p>
+<figure><img src="screenshots/p3_security.png" alt="Four layers of protection: perimeter, access, data, and recovery." loading="lazy"></figure>
+<p><em>Four layers of protection: perimeter, access, data, and recovery.</em></p>
+<h3 id="perimeter">Perimeter</h3>
+<p>All requests pass through a controlled entry point: an HttpOnly cookie session, an inactivity timeout, CSRF tokens for forms and APIs, and Helmet security HTTP headers. Login attempt frequency is limited: after a series of failures, an IP is temporarily blocked for 15 minutes. The current build includes a dedicated HTTPS listener with HSTS. This doesn&#x27;t remove the need for proper network segmentation, but it reduces the risk of accidental and simple attacks.</p>
+<h3 id="access">Access</h3>
+<p>Authentication supports local accounts and Active Directory via LDAP. Permissions are built on RBAC: groups, portal permissions, and granular action permissions. Least-privilege is built into the interface: without permission for a portal, its tile isn&#x27;t shown, and a direct request is rejected. The <strong>core.admin</strong> permission is granted only to those who genuinely need full access; everyone else gets specific <strong>portal.&lt;id&gt;</strong> and <strong>view / edit / run / settings</strong> permissions. All significant actions are recorded in the audit log.</p>
+<h3 id="data">Data</h3>
+<p>Core and portal storage is encrypted with AES-256-GCM. The key is stored in the MASTER_KEY environment variable and does not sit next to the data; separate keys are derived from it for different scopes. User passwords are stored as strong hashes. Service secrets and tokens are encrypted. Next to the working storage file is a snapshot of the last successful state, last-good: if the file is corrupted or truncated, the platform will try to recover it rather than start from empty. Logs are rotated so they don&#x27;t grow endlessly and important events aren&#x27;t lost.</p>
+<h3 id="recovery">Recovery</h3>
+<p>Failure is not a question of &quot;if&quot; but of &quot;when.&quot; That&#x27;s why the platform includes a full archive by date, a report on its completion, restoration from the archive, a <strong>/healthz</strong> readiness check after restart, and a graceful restart script with a login check. For hangs, there is a watchdog that monitors the service state and restarts it if necessary. Migration to a new server is described in a separate guide: installation, data migration, and verification of all sections.</p>
+<div class="callout note"><div class="callout-title">ℹ️ <strong>Security Is a Process</strong></div><div class="callout-body">No set of settings provides absolute protection. But when encryption, RBAC, auditing, backups, and recoverability are combined in one product, risks are managed systemically rather than through heroic efforts late at night.</div></div>
+<hr>
+<h2 id="chapter-3-reliability-and-recovery">Chapter 3. Reliability and Recovery</h2>
+<p>The most underrated part of the platform isn&#x27;t the pretty screens but what happens after a failure. If the storage file is corrupted, if an update went wrong, if the server rebooted at three in the morning, the tool must be able to recover and explain what happened.</p>
+<p><strong>Storage resilience.</strong> For the core and portals, the scheme is &quot;working file + snapshot of the last good state + deferred copy of the corrupted file.&quot; On a successful write, last-good is updated. If a decryption error occurs on read or the file turns out to be truncated, the platform doesn&#x27;t silently create an empty storage; it tries to recover from the saved state and writes diagnostics. For portals this is especially important: losing store.enc would mean losing directories, passwords, and settings.</p>
+<p><strong>Full platform archive.</strong> A dedicated administration section assembles a date-stamped ZIP from the selected components: the core data, the backups directory with device configurations, and, if needed, the entire installation. The destination can be a local directory or an SMB share. There is a schedule, copy and packaging progress, a final report with the number of copied and skipped files, a copy-report button, a log, and a restore tab.</p>
+<figure><img src="screenshots/p3_backup.png" alt="Full platform archive: components, launch, report, and restoration." loading="lazy"></figure>
+<p><em>Full platform archive: components, launch, report, and restoration.</em></p>
+<p><strong>Graceful restart.</strong> Restarting production isn&#x27;t &quot;stop the process and start it again.&quot; A dedicated script is used: it gracefully stops the service, waits for /healthz to be ready, checks /login, and on failure collects diagnostics and writes a log. This protects against the classic situation of &quot;port open, but HTTP silent.&quot; For hangs, there is a watchdog that checks the service state and restarts it if necessary.</p>
+<p><strong>Post-update checks.</strong> After changes to the core or portals, syntax is checked, the service is restarted, healthz and login are verified, and if a separate staging environment exists, changes are first tested on a copy. This discipline doesn&#x27;t guarantee the absence of errors, but it keeps them from reaching users immediately.</p>
+<div class="callout tip"><div class="callout-title">💡 <strong>The Backup Rule</strong></div><div class="callout-body">A backup counts as real only once you&#x27;ve successfully restored from it at least once. That&#x27;s why restoration in the platform is the same kind of button and the same kind of log as creating an archive.</div></div>
+<hr>
+<h2 id="chapter-4-installation-updates-and-operations">Chapter 4. Installation, Updates, and Operations</h2>
+<p>The platform is installed on a Windows server via a wizard. There are two distribution variants: Admin_version and Full_version. The wizard offers to choose an installation directory (not Program Files), set the admin user&#x27;s password, specify the HTTP port, and register a Windows service. After installation, the login page opens, and built-in help and initial platform setup are available.</p>
+<figure><img src="screenshots/p3_install.png" alt="Installation and readiness checks: from the Setup wizard to the first login and migration to a new server." loading="lazy"></figure>
+<p><em>Installation and readiness checks: from the Setup wizard to the first login and migration to a new server.</em></p>
+<p>After installation the database is empty. The administrator enables the needed portals in the registry, creates RBAC groups, assigns users, and configures Telegram and LDAP. The help and initial setup page contain links to the installation guide. If the platform needs to be moved to another server, a documented procedure is used: installation, migration of data and backups, and verification of sections and logins.</p>
+<p>Operations means not only updates but also observability. The logs section shows platform events, the audit log stores administrator actions and logins, healthz answers the question &quot;is the process alive,&quot; and the built-in help explains what to do in typical situations. If something goes wrong, the administrator has not just a log but a clear recovery scenario.</p>
+<figure><img src="screenshots/p3_help.png" alt="Built-in help: descriptions of sections, fields, steps, access rights, and a screen diagram." loading="lazy"></figure>
+<p><em>Built-in help: descriptions of sections, fields, steps, access rights, and a screen diagram.</em></p>
+<h3 id="mobile-access">Mobile Access</h3>
+<p>A separate Mobile API module lets you work with the platform from a phone without installing an app from a store: the web version /m/ opens in Safari or Chrome and can be added to the Home screen. For external clients there is an API at /api/mobile with login, logout, me, and audit methods; authorization uses a Bearer token, and the token lifetime is set in the environment. Access to the audit log requires administrator rights or a special audit-viewing permission.</p>
+<figure><img src="screenshots/p3_mobile.png" alt="Mobile web version and platform API: logs and events within reach." loading="lazy"></figure>
+<p><em>Mobile web version and platform API: logs and events within reach.</em></p>
+<hr>
+<h2 id="chapter-5-numbers-facts-and-what-i-learned">Chapter 5. Numbers, Facts, and What I Learned</h2>
+<div class="table-wrap"><table><thead><tr><th>22</th><th>700+</th><th>≈200K</th><th>1</th></tr></thead><tbody><tr><td>active portals — in the core and registry</td><td>JavaScript files — core and modules</td><td>lines of code — JS only in the core and portals</td><td>entry point — one login, one audit</td></tr></tbody></table></div>
+<p>These numbers are not an end in themselves. They show the scale of the accumulated codebase: the count includes all core and portal JS, including monoliths, migrations, and legacy code, not just the new &quot;clean&quot; code. The story began with a desire to stop switching windows, and behind every line here is a concrete pain point: somewhere a notification was missing, somewhere else a schedule, a deletion confirmation, or a clear error instead of a silent failure.</p>
+<h3 id="what-this-project-taught-me">What This Project Taught Me</h3>
+<ul><li>Start with the most tedious routine, not the prettiest feature. Routine produces a measurable result fastest.</li><li>Module boundaries matter more than the speed of the first prototype. If every portal reaches into someone else&#x27;s storage and draws its own header, in a month the project becomes unmanageable.</li><li>A unified interface isn&#x27;t aesthetics; it reduces errors and saves training time.</li><li>Security must be built in from the start: permissions, encryption, auditing, and backups are expensive to bolt on after the fact.</li><li>Documentation and help are part of the product. If a person didn&#x27;t understand how a section works, the feature might as well not exist.</li><li>A backup is verified only by restoration. Everything else is complacency.</li><li>Any automation must be observable: schedule, result, error, and notification. Otherwise it&#x27;s just manual work moved to the night.</li><li>Don&#x27;t drag real data into examples. Simulated data demonstrates capabilities just as well and doesn&#x27;t expose anyone.</li></ul>
+<div class="callout note"><div class="callout-title">ℹ️ <strong>What&#x27;s Next</strong></div><div class="callout-body">The platform continues to evolve: new portals appear, existing ones improve, and integrations and checks expand. The main principle remains the same: less routine, more manageability and transparency.</div></div>
+<hr>
+<h2 id="chapter-6-if-you-recognized-yourself">Chapter 6. If You Recognized Yourself</h2>
+<p>If you read this story and recognized your own workday in it — congratulations, you&#x27;re not alone. The problem isn&#x27;t that you haven&#x27;t automated enough. The problem is that systems rarely agree with each other on their own. Someone has to build a common layer: login, permissions, data, scheduling, notifications, and logging. That &quot;someone&quot; could very well be you.</p>
+<p>I like the idea that order begins not with a big program but with a small script that captured a switch&#x27;s configuration for you today. A year later, those scripts become a portal. Two years later, a platform. The main thing is not to wait for the perfect moment and not to try to do everything at once.</p>
+<h3 id="what-it-cost">What It Cost</h3>
+<p>I&#x27;ll be honest about the price. These weren&#x27;t sprints or business trips — they were evenings after work, weekends, and sometimes nights. The count isn&#x27;t in weeks but in hundreds of evenings. Things broke in various ways: a corrupted core.enc that once made all accounts &quot;disappear&quot;; silent service hangs where the port is open but HTTP is silent; Cyrillic characters in UNC paths and broken encodings; passwords I had forgotten myself. There were moments when I wanted to wipe everything and start over. But each time, the cause of rework turned out to be not the idea but the rush: wherever I saved time on checks and copies, time came back with interest.</p>
+<h3 id="what-i-would-tell-myself-at-the-beginning">What I Would Tell Myself at the Beginning</h3>
+<ul><li>Don&#x27;t start with architecture — start with one pain you cannot tolerate.</li><li>Write your principles before the code, not after: they are cheaper than any rework.</li><li>Build the first portal around the most painful routine, not the easiest task.</li><li>A backup becomes real only after its first successful restoration.</li><li>Don&#x27;t wait for the perfect moment — it won&#x27;t come; there&#x27;s only tonight, which you can spend on the work.</li></ul>
+<figure><img src="screenshots/p3_cta.png" alt="If the story resonated, let&#x27;s talk. Send me a direct message on GitHub or create an Issue / Discussion in the repository." loading="lazy"></figure>
+<p><em>If the story resonated, let&#x27;s talk. Send me a direct message on GitHub or create an Issue / Discussion in the repository.</em></p>
+<p>The goal of this story is not to show &quot;how it should be done&quot; but to convey a simple thing: when you understand what you&#x27;re doing, when you see the architecture — what controls what and where data comes from — and can write a clear technical specification, the result turns out decent. A spec here isn&#x27;t bureaucracy; it&#x27;s a way to agree in advance: what data to collect, from where, at what interval, what counts as an error, and where to send a notification. With a good spec, even a complex system comes together piece by piece.</p>
+<p>And honestly: the platform isn&#x27;t perfect yet. It needs finishing, debugging, and testing — some things break, some call for refactoring, some are waiting their turn. But this is already a process, not a problem: the system has an architecture, logs, tests, and clear points of growth.</p>
+<p>Separately, on security and performance. For a platform that manages access, passwords, and infrastructure, checks for possible compromises are mandatory: passwords are stored only as strong hashes, secrets and portal data live in encrypted stores, access is governed by RBAC with action auditing, and the code must be optimized so the interface and reports work fast. Security, speed, and a clear architecture are not three separate tasks but three sides of one result.</p>
+<p>If the story resonated, if you have questions, ideas, or a desire to take part in improving it — send me a direct message on GitHub or create an Issue / Discussion in the repository. I&#x27;d welcome feedback: what was useful, what&#x27;s missing, and which portals and integrations would be worth adding.</p>
+<p>And last, the most important thing. This story isn&#x27;t about automating everything. It&#x27;s about how the time you free up can be spent on tasks that are truly interesting: architecture, development, people. When it all gets too much, that&#x27;s not a verdict. It&#x27;s a point from which something good sometimes begins.</p>
+<hr>
+</article><div class="share-row"><span class="share-label">Share:</span><a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3-en.html&text=When everything got on your nerves… — Part 3. Reliability and life after routine — When everything got on your nerves…" target="_blank" rel="noopener">Telegram</a><a class="share-btn" href="https://vk.com/share.php?url=https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3-en.html&title=When everything got on your nerves… — Part 3. Reliability and life after routine — When everything got on your nerves…" target="_blank" rel="noopener">VK</a><button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3-en.html">Copy link</button></div><nav class="prevnext"><a class="pn-btn" href="part2-en.html">← Part 2</a><a class="pn-btn" href="en.html">Home →</a></nav></div></div>
+</div>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 “When everything got on your nerves…” · <a href="LICENSE">CC BY-NC-SA 4.0</a></span>
+    <span><a href="feed-en.xml">RSS</a> · <a href="en.html">Home</a> · <a href="index.html">Русский</a></span>
+  </div>
+</footer>
+<!-- analytics: insert Yandex.Metrika or Plausible code -->
+<script src="assets/story.js" defer></script>
+</body>
+</html>

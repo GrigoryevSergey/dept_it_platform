@@ -7,29 +7,36 @@
 <meta name="description" content="Зачем всё началось: множество систем, принципы, первая версия, архитектура и первый портал ELTEX.">
 <meta name="author" content="ИТ-специалист">
 <meta name="theme-color" content="#d1242f">
-<link rel="canonical" href="https://grigorsergey.github.io/kogda-vse-nadoelo/part1.html">
+<link rel="canonical" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html">
+<link rel="alternate" hreflang="ru" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html"><link rel="alternate" hreflang="en" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1-en.html">
 <meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Часть 1. Хаос, который достал — Когда всё надоело…">
 <meta property="og:description" content="Зачем всё началось: множество систем, принципы, первая версия, архитектура и первый портал ELTEX.">
-<meta property="og:url" content="https://grigorsergey.github.io/kogda-vse-nadoelo/part1.html">
-<meta property="og:image" content="https://grigorsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png">
+<meta property="og:url" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html">
+<meta property="og:image" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png">
 <meta property="og:site_name" content="Когда всё надоело…">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Часть 1. Хаос, который достал — Когда всё надоело…">
 <meta name="twitter:description" content="Зачем всё началось: множество систем, принципы, первая версия, архитектура и первый портал ELTEX.">
-<meta name="twitter:image" content="https://grigorsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png">
+<meta name="twitter:image" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png">
 <link rel="alternate" type="application/rss+xml" title="Когда всё надоело…" href="feed.xml">
 <link rel="icon" type="image/svg+xml" href="assets/platform-logo.svg">
 <link rel="stylesheet" href="assets/story.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Часть 1. Хаос, который достал — Когда всё надоело…", "description": "Зачем всё началось: множество систем, принципы, первая версия, архитектура и первый портал ELTEX.", "inLanguage": "ru", "author": {"@type": "Person", "name": "ИТ-специалист"}, "publisher": {"@type": "Organization", "name": "Когда всё надоело…"}, "mainEntityOfPage": "https://grigorsergey.github.io/kogda-vse-nadoelo/part1.html", "image": "https://grigorsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
+<script>try{var z=localStorage.getItem('kogda-zoom'); if(z) document.documentElement.style.setProperty('--page-zoom', z);}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Часть 1. Хаос, который достал — Когда всё надоело…", "description": "Зачем всё началось: множество систем, принципы, первая версия, архитектура и первый портал ELTEX.", "inLanguage": "ru", "author": {"@type": "Person", "name": "ИТ-специалист"}, "publisher": {"@type": "Organization", "name": "Когда всё надоело…"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html", "image": "https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
 
 </head>
 <body>
 <div class="progress"><span id="progressBar"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html"><img src="assets/platform-logo.svg" alt="Логотип"><span>Когда всё надоело…</span></a>
-    <nav class="site-nav"><a class="nav-link" href="index.html">Главная</a><a class="nav-link active" href="part1.html">Часть 1</a><a class="nav-link" href="part2.html">Часть 2</a><a class="nav-link" href="part3.html">Часть 3</a><a class="nav-link" href="en.html">English</a></nav>
+    <a class="brand" href="index.html"><img src="assets/platform-logo.svg" alt="Logo"><span>Когда всё надоело…</span></a>
+    <nav class="site-nav"><a class="nav-link" href="index.html">Главная</a><a class="nav-link active" href="part1.html">Часть 1</a><a class="nav-link" href="part2.html">Часть 2</a><a class="nav-link" href="part3.html">Часть 3</a><a class="nav-link" href="en.html">English</a><div class="font-controls" role="group" aria-label="Размер шрифта">
+      <button type="button" class="font-btn" data-font="dec" title="Меньше шрифт">A−</button>
+      <button type="button" class="font-btn" data-font="reset" title="Обычный размер">A</button>
+      <button type="button" class="font-btn" data-font="inc" title="Больше шрифт">A+</button>
+    </div></nav>
   </div>
 </header>
 <div class="wrap page-wrap">
@@ -132,11 +139,7 @@
 <p>В следующей части — подробная экскурсия по каждому модулю платформы: ядро и права, сеть и инфраструктура, учётные записи и почта, мониторинг и аудит, рабочие места и DLP, знания и AI. С описаниями, возможностями и экранами.</p>
 <div class="callout tip"><div class="callout-title">💡 <strong>Продолжение следует</strong></div><div class="callout-body">Часть 2. Внутри платформы: 22 портала, которые работают за вас.</div></div>
 <hr>
-</article><div class="share-row"><span class="share-label">Поделиться:</span>
-      <a class="share-btn" href="https://t.me/share/url?url=https://grigorsergey.github.io/kogda-vse-nadoelo/part1.html&text=Часть 1. Хаос, который достал — «Когда всё надоело…»" target="_blank" rel="noopener">Telegram</a>
-      <a class="share-btn" href="https://vk.com/share.php?url=https://grigorsergey.github.io/kogda-vse-nadoelo/part1.html&title=Часть 1. Хаос, который достал — «Когда всё надоело…»" target="_blank" rel="noopener">VK</a>
-      <button class="share-btn" type="button" data-copy-link="https://grigorsergey.github.io/kogda-vse-nadoelo/part1.html">Скопировать ссылку</button>
-    </div><nav class="prevnext"><a class="pn-btn" href="index.html">← К началу</a><a class="pn-btn" href="part2.html">Часть 2 →</a></nav></div></div>
+</article><div class="share-row"><span class="share-label">Поделиться:</span><a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html&text=Часть 1. Хаос, который достал — «Когда всё надоело…»" target="_blank" rel="noopener">Telegram</a><a class="share-btn" href="https://vk.com/share.php?url=https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html&title=Часть 1. Хаос, который достал — «Когда всё надоело…»" target="_blank" rel="noopener">VK</a><button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html">Скопировать ссылку</button></div><nav class="prevnext"><a class="pn-btn" href="index.html">← К началу</a><a class="pn-btn" href="part2.html">Часть 2 →</a></nav></div></div>
 </div>
 <footer class="site-footer">
   <div class="wrap footer-inner">

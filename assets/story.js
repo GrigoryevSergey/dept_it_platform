@@ -40,3 +40,34 @@
     });
   }
 })();
+
+(function(){
+  var levels = [0.85, 0.92, 1, 1.08, 1.18, 1.3];
+  var cur = 2;
+  try {
+    var saved = parseFloat(localStorage.getItem('kogda-zoom'));
+    if (saved && !isNaN(saved)) {
+      var near = 0; for (var i=0;i<levels.length;i++) if (Math.abs(levels[i]-saved) < Math.abs(levels[near]-saved)) near = i;
+      cur = near;
+    }
+  } catch(e) {}
+  function apply(){
+    var z = levels[cur];
+    document.documentElement.style.setProperty('--page-zoom', z);
+    try { localStorage.setItem('kogda-zoom', z); } catch(e) {}
+    document.querySelectorAll('.font-btn').forEach(function(b){
+      var act = b.getAttribute('data-font');
+      b.classList.toggle('active', (act==='dec' && cur>0) || (act==='inc' && cur<levels.length-1));
+    });
+  }
+  document.querySelectorAll('.font-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var act = btn.getAttribute('data-font');
+      if (act === 'dec' && cur > 0) cur--;
+      else if (act === 'inc' && cur < levels.length-1) cur++;
+      else if (act === 'reset') cur = 2;
+      apply();
+    });
+  });
+  apply();
+})();
