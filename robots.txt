@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# После публикации замените GrigoryevSergey и dept_it_platform на свои значения:
 Sitemap: https://grigoryevsergey.github.io/dept_it_platform/sitemap.xml
