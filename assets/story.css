@@ -87,13 +87,18 @@ img{max-width:100%;height:auto}
 #progressBar{display:block;height:3px;background:var(--red);width:0;transition:width .1s linear}
 .pub-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:start;margin-top:10px}
 .pub-main{min-width:0}
-.pub-toc{position:sticky;top:82px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px 12px;font-size:12.5px;max-height:calc(100vh - 110px);overflow:auto;box-shadow:0 10px 26px -24px rgba(15,23,42,.4)}
-.pub-toc .toc-title{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:800;margin-bottom:8px}
-.pub-toc ol{margin:0;padding-left:18px;color:#475569}
-.pub-toc li{margin:5px 0;line-height:1.4}
-.pub-toc a{color:#475569;font-weight:500}
-.pub-toc a:hover{color:var(--red)}
-.pub-toc a.active{color:var(--red);font-weight:700}
+.pub-toc{position:sticky;top:82px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px 12px;font-size:12.5px;max-height:calc(100vh - 110px);overflow:auto;box-shadow:0 10px 26px -24px rgba(15,23,42,.4);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+.pub-toc .toc-title{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--red);font-weight:800;margin-bottom:9px;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pub-toc .toc-title::-webkit-details-marker{display:none}
+.pub-toc .toc-title::after{content:"▾";font-size:13px;line-height:1;color:#94a3b8;transition:transform .2s ease}
+.pub-toc:not([open]) .toc-title{margin-bottom:0}
+.pub-toc:not([open]) .toc-title::after{transform:rotate(-90deg)}
+.pub-toc ol{margin:0;padding-left:20px;color:#334155}
+.pub-toc li{margin:6px 0;line-height:1.45;color:#334155}
+.pub-toc a{color:#334155;font-weight:600;text-decoration:none;letter-spacing:.002em}
+.pub-toc a:hover{color:var(--red);text-decoration:none}
+.pub-toc a.active{color:var(--red);font-weight:600}
+.pub-toc li::marker{color:#94a3b8;font-weight:600}
 .pub-meta{display:flex;gap:8px 16px;flex-wrap:wrap;color:#64748b;font-size:12.5px;margin:-2px 0 18px;border-bottom:1px solid var(--line);padding-bottom:12px}
 .hero-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .hero-brand img{width:52px;height:52px;border-radius:13px}
@@ -219,3 +224,31 @@ body.lightbox-open{overflow:hidden}
 
 .brand-line{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
 .brand-tag{font-size:11.5px;font-weight:600;color:#64748b;letter-spacing:.01em}
+
+/* Distribution note at the end of the article */
+.dist-card{position:relative;display:flex;align-items:flex-start;gap:14px;margin:26px 0 14px;padding:20px 22px 18px;border:1px solid #ecc7cb;border-radius:16px;background:linear-gradient(135deg,#ffffff 0%,#fff7f7 100%);box-shadow:0 18px 38px -30px rgba(209,36,47,.55)}
+.dist-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--red);border-radius:16px 0 0 16px}
+.dist-icon{flex:0 0 auto;width:38px;height:38px;border-radius:11px;background:#fff1f2;border:1px solid #f4d5d8;color:var(--red);display:flex;align-items:center;justify-content:center}
+.dist-body{min-width:0}
+.dist-text{font-size:13.5px;color:#334155;line-height:1.55;margin:0 0 9px!important;font-weight:600}
+.dist-link{display:inline-flex;align-items:center;max-width:100%;padding:9px 12px;background:#fff;border:1px solid #e6c7ca;border-radius:9px;font-family:Consolas,"Courier New",monospace;font-size:12px;color:#b42318;word-break:break-all;text-decoration:none;font-weight:600;box-shadow:0 6px 16px -14px rgba(15,23,42,.35)}
+.dist-link:hover{background:#fff1f2;border-color:var(--red);text-decoration:none}
+.dist-note{font-size:11.5px;color:#64748b;margin:8px 0 0!important}
+@media (max-width:640px){.dist-card{flex-direction:column;gap:10px;padding:16px 16px 14px}.dist-icon{width:34px;height:34px}.dist-card h3{font-size:16px}.dist-link{font-size:11.5px;padding:8px 10px}}
+
+@media (max-width:900px){
+  .pub-toc{order:0;position:static;max-height:none;margin-bottom:0}
+  .pub-main{order:1}
+}
+@media (max-width:780px){
+  .site-header{position:static}
+  .header-inner{gap:8px;padding:8px 0}
+  .site-nav{width:100%;margin-left:0;justify-content:center;gap:4px}
+  .nav-link{padding:4px 9px;min-height:28px;font-size:12px}
+  .font-controls{width:100%;justify-content:center;border-left:0;margin-left:0;padding-left:0}
+}
+@media (max-width:640px){
+  .dist-card{padding:16px 16px 14px}
+  .dist-card h3{font-size:16px}
+  .dist-link{font-size:11.5px;padding:8px 10px}
+}

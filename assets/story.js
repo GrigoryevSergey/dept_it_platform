@@ -162,3 +162,10 @@
     window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
   });
 })();
+
+(function(){
+  var toc = document.querySelector('details.pub-toc');
+  if (toc && window.matchMedia && window.matchMedia('(max-width:900px)').matches) {
+    toc.open = false;
+  }
+})();
