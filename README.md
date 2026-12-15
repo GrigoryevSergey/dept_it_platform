@@ -1,8 +1,8 @@
 # Когда всё надоело…
 
-**История создания единого портала ИТ-специалиста**
+**История создания единой платформы для ИТ отдела.**
 
-Автор: [@GrigoryevSergey](https://github.com/GrigoryevSergey)
+[@GrigoryevSergey](https://github.com/GrigoryevSergey)
 
 Публикация: **https://grigoryevsergey.github.io/dept_it_platform/**
 

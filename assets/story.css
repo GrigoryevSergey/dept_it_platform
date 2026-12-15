@@ -146,3 +146,9 @@ body.lightbox-open{overflow:hidden}
   .lightbox{padding:12px}.lightbox-img{max-width:96vw;max-height:78vh}
   .lightbox-prev{left:6px}.lightbox-next{right:6px}.lightbox-close{top:10px;right:10px}
 }
+
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-title{font-weight:800}
+.brand-handle{font-size:11px;color:#64748b;font-weight:600;margin-top:1px}
+.footer-author{text-align:center;margin-bottom:8px;font-size:13px;font-weight:700}
+.footer-author a{color:var(--red)}
