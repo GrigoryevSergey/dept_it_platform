@@ -2,27 +2,27 @@
 <rss version="2.0">
   <channel>
     <title>Когда всё надоело…</title>
-    <link>https://grigoryevsergey.github.io/kogda-vse-nadoelo/</link>
+    <link>https://grigoryevsergey.github.io/dept_it_platform/</link>
     <description>История создания единого портала ИТ-специалиста</description>
     <language>ru</language>
     <item>
       <title>Часть 1. Хаос, который достал</title>
-      <link>https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html</link>
-      <guid>https://grigoryevsergey.github.io/kogda-vse-nadoelo/part1.html</guid>
+      <link>https://grigoryevsergey.github.io/dept_it_platform/part1.html</link>
+      <guid>https://grigoryevsergey.github.io/dept_it_platform/part1.html</guid>
       <pubDate>Mon, 15 Dec 2026 12:00:00 +0300</pubDate>
       <description>Зачем всё началось: множество систем, принципы, первая версия, архитектура и первый портал ELTEX.</description>
     </item>
     <item>
       <title>Часть 2. Внутри платформы</title>
-      <link>https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html</link>
-      <guid>https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html</guid>
+      <link>https://grigoryevsergey.github.io/dept_it_platform/part2.html</link>
+      <guid>https://grigoryevsergey.github.io/dept_it_platform/part2.html</guid>
       <pubDate>Mon, 15 Dec 2026 12:00:00 +0300</pubDate>
       <description>Ядро, RBAC, планировщики и уведомления, затем все 22 портала: возможности, экраны и общие правила.</description>
     </item>
     <item>
       <title>Часть 3. Надёжность и жизнь после рутины</title>
-      <link>https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3.html</link>
-      <guid>https://grigoryevsergey.github.io/kogda-vse-nadoelo/part3.html</guid>
+      <link>https://grigoryevsergey.github.io/dept_it_platform/part3.html</link>
+      <guid>https://grigoryevsergey.github.io/dept_it_platform/part3.html</guid>
       <pubDate>Mon, 15 Dec 2026 12:00:00 +0300</pubDate>
       <description>Безопасность, шифрование, восстановление, архив, установка, мобильный доступ и итоговые выводы.</description>
     </item>

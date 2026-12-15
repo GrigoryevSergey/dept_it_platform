@@ -2,9 +2,11 @@
 
 **История создания единого портала ИТ-специалиста**
 
-Публикация: **https://grigoryevsergey.github.io/kogda-vse-nadoelo/**
+Автор: [@GrigoryevSergey](https://github.com/GrigoryevSergey)
 
-English version: **https://grigoryevsergey.github.io/kogda-vse-nadoelo/en.html**
+Публикация: **https://grigoryevsergey.github.io/dept_it_platform/**
+
+English version: **https://grigoryevsergey.github.io/dept_it_platform/en.html**
 
 Три части о том, как множество систем, отчётов и потоков уведомлений превратились в одну точку входа и общий центр управления: архитектура, 22 портала, безопасность, резервные копии и автоматизация.
 

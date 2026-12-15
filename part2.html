@@ -5,26 +5,26 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Часть 2. Внутри платформы — Когда всё надоело…</title>
 <meta name="description" content="Ядро, RBAC, планировщики и уведомления, затем все 22 портала: возможности, экраны и общие правила.">
-<meta name="author" content="ИТ-специалист">
+<meta name="author" content="@GrigoryevSergey">
 <meta name="theme-color" content="#d1242f">
-<link rel="canonical" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html">
-<link rel="alternate" hreflang="ru" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html"><link rel="alternate" hreflang="en" href="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2-en.html">
+<link rel="canonical" href="https://grigoryevsergey.github.io/dept_it_platform/part2.html">
+<link rel="alternate" hreflang="ru" href="https://grigoryevsergey.github.io/dept_it_platform/part2.html"><link rel="alternate" hreflang="en" href="https://grigoryevsergey.github.io/dept_it_platform/part2-en.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Часть 2. Внутри платформы — Когда всё надоело…">
 <meta property="og:description" content="Ядро, RBAC, планировщики и уведомления, затем все 22 портала: возможности, экраны и общие правила.">
-<meta property="og:url" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html">
-<meta property="og:image" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png">
+<meta property="og:url" content="https://grigoryevsergey.github.io/dept_it_platform/part2.html">
+<meta property="og:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
 <meta property="og:site_name" content="Когда всё надоело…">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Часть 2. Внутри платформы — Когда всё надоело…">
 <meta name="twitter:description" content="Ядро, RBAC, планировщики и уведомления, затем все 22 портала: возможности, экраны и общие правила.">
-<meta name="twitter:image" content="https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png">
+<meta name="twitter:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
 <link rel="alternate" type="application/rss+xml" title="Когда всё надоело…" href="feed.xml">
 <link rel="icon" type="image/svg+xml" href="assets/platform-logo.svg">
 <link rel="stylesheet" href="assets/story.css">
 <script>try{var z=localStorage.getItem('kogda-zoom'); if(z) document.documentElement.style.setProperty('--page-zoom', z);}catch(e){}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Часть 2. Внутри платформы — Когда всё надоело…", "description": "Ядро, RBAC, планировщики и уведомления, затем все 22 портала: возможности, экраны и общие правила.", "inLanguage": "ru", "author": {"@type": "Person", "name": "ИТ-специалист"}, "publisher": {"@type": "Organization", "name": "Когда всё надоело…"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html", "image": "https://grigoryevsergey.github.io/kogda-vse-nadoelo/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Часть 2. Внутри платформы — Когда всё надоело…", "description": "Ядро, RBAC, планировщики и уведомления, затем все 22 портала: возможности, экраны и общие правила.", "inLanguage": "ru", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "Когда всё надоело…"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part2.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
 
 </head>
 <body>
@@ -42,7 +42,7 @@
 <div class="wrap page-wrap">
 <div class="pub-layout"><aside class="pub-toc"><div class="toc-title">Содержание</div><ol><li><a href="#глава-1-ядро-вход-права-и-общее-администрирование">Глава 1. Ядро: вход, права и общее администрирование</a></li><li><a href="#глава-2-сеть-и-инфраструктура">Глава 2. Сеть и инфраструктура</a></li><li><a href="#глава-3-учётные-записи-почта-и-домены">Глава 3. Учётные записи, почта и домены</a></li><li><a href="#глава-4-мониторинг-и-аудит">Глава 4. Мониторинг и аудит</a></li><li><a href="#глава-5-рабочие-места-и-порядок">Глава 5. Рабочие места и порядок</a></li><li><a href="#глава-6-знания-ai-и-единый-стиль">Глава 6. Знания, AI и единый стиль</a></li><li><a href="#глава-7-коротко-о-каждом-портале">Глава 7. Коротко о каждом портале</a></li></ol></aside><div class="pub-main"><article class="story">
 <h1 id="когда-всё-надоело-часть-2-внутри-платформы">Когда всё надоело… — Часть 2. Внутри платформы</h1>
-<div class="pub-meta"><span>Автор: ИТ-специалист</span><span>15 декабря 2026</span><span>≈ 23 мин чтения</span></div>
+<div class="pub-meta"><span>Автор: <a href="https://github.com/GrigoryevSergey">@GrigoryevSergey</a></span><span>15 декабря 2026</span><span>≈ 23 мин чтения</span></div>
 <div class="callout note"><div class="callout-title">ℹ️ <strong>Примечание для читателей</strong></div><div class="callout-body">Данные в примерах, таблицах и скриншотах — смоделированные (вымышленные), чтобы не нарушать политики ИБ. Совпадения случайны.</div></div>
 <p><em>Подробный разбор возможностей: ядро, RBAC, безопасность и 22 портала, которые работают за вас.</em></p>
 <p>Если первая часть — это история о том, зачем всё это было нужно, то вторая — экскурсия по тому, что получилось. Мы пройдём по ядру платформы, затем по каждому крупному порталу: что он умеет, какие задачи решает, как выглядит на экране и почему устроен именно так.</p>
@@ -207,7 +207,7 @@
 <p>Конечно, это не предел. Платформа задумывалась как конструктор: если появляется новая боль, добавляется новый модуль, а ядро и общие правила остаются прежними. Главное — не забывать, что ценность не в количестве порталов, а в том, что каждый из них убирает ручную работу и делает результат проверяемым.</p>
 <div class="callout tip"><div class="callout-title">💡 <strong>Продолжение следует</strong></div><div class="callout-body">Часть 3. Надёжность и жизнь после рутины: безопасность, резервные копии, восстановление, установка, один день с платформой и главный вывод всей истории.</div></div>
 <hr>
-</article><div class="share-row"><span class="share-label">Поделиться:</span><a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html&text=Часть 2. Внутри платформы — «Когда всё надоело…»" target="_blank" rel="noopener">Telegram</a><a class="share-btn" href="https://vk.com/share.php?url=https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html&title=Часть 2. Внутри платформы — «Когда всё надоело…»" target="_blank" rel="noopener">VK</a><button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/kogda-vse-nadoelo/part2.html">Скопировать ссылку</button></div><nav class="prevnext"><a class="pn-btn" href="part1.html">← Часть 1</a><a class="pn-btn" href="part3.html">Часть 3 →</a></nav></div></div>
+</article><div class="share-row"><span class="share-label">Поделиться:</span><a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/dept_it_platform/part2.html&text=Часть 2. Внутри платформы — «Когда всё надоело…»" target="_blank" rel="noopener">Telegram</a><a class="share-btn" href="https://vk.com/share.php?url=https://grigoryevsergey.github.io/dept_it_platform/part2.html&title=Часть 2. Внутри платформы — «Когда всё надоело…»" target="_blank" rel="noopener">VK</a><button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/dept_it_platform/part2.html">Скопировать ссылку</button></div><nav class="prevnext"><a class="pn-btn" href="part1.html">← Часть 1</a><a class="pn-btn" href="part3.html">Часть 3 →</a></nav></div></div>
 </div>
 <footer class="site-footer">
   <div class="wrap footer-inner">
