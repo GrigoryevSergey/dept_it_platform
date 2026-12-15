@@ -1,4 +1,4 @@
-# Когда всё надоело…
+# Dept_it — История одной платформы
 
 **История создания единой платформы для ИТ отдела.**
 
@@ -12,4 +12,4 @@ English version: **https://grigoryevsergey.github.io/dept_it_platform/en.html**
 
 > Все данные в примерах, таблицах и скриншотах — смоделированные (вымышленные), чтобы не нарушать политики ИБ. Совпадения случайны.
 
-Лицензия: [CC BY-NC-SA 4.0](LICENSE).
+Лицензия: [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE).

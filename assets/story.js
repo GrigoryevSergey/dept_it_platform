@@ -141,3 +141,24 @@
     });
   });
 })();
+
+(function(){
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'to-top';
+  var en = (document.documentElement.lang || 'ru').toLowerCase().indexOf('en') === 0;
+  btn.setAttribute('aria-label', en ? 'Back to top' : 'Наверх');
+  btn.innerHTML = '↑ <span>' + (en ? 'Top' : 'Наверх') + '</span>';
+  document.documentElement.appendChild(btn);
+  function update(){
+    if (window.scrollY > 360 || document.documentElement.scrollTop > 360) btn.classList.add('show');
+    else btn.classList.remove('show');
+  }
+  window.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update);
+  update();
+  btn.addEventListener('click', function(){
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
+  });
+})();

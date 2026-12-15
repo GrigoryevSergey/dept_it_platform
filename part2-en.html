@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>When everything got on your nerves… — Part 2. Inside the platform</title>
+<title>Dept_it — Part 2. Inside the platform</title>
 <meta name="description" content="English version of Part 2 of the story about building a single IT platform.">
 <meta name="author" content="@GrigoryevSergey">
 <meta name="theme-color" content="#d1242f">
@@ -11,27 +11,33 @@
 <link rel="alternate" hreflang="ru" href="https://grigoryevsergey.github.io/dept_it_platform/part2.html"><link rel="alternate" hreflang="en" href="https://grigoryevsergey.github.io/dept_it_platform/part2-en.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="When everything got on your nerves… — Part 2. Inside the platform">
+<meta property="og:title" content="Dept_it — Part 2. Inside the platform">
 <meta property="og:description" content="English version of Part 2 of the story about building a single IT platform.">
 <meta property="og:url" content="https://grigoryevsergey.github.io/dept_it_platform/part2-en.html">
 <meta property="og:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
-<meta property="og:site_name" content="The Story of One Platform">
+<meta property="og:site_name" content="Dept_it — The Story of One Platform">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="When everything got on your nerves… — Part 2. Inside the platform">
+<meta name="twitter:title" content="Dept_it — Part 2. Inside the platform">
 <meta name="twitter:description" content="English version of Part 2 of the story about building a single IT platform.">
 <meta name="twitter:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
-<link rel="alternate" type="application/rss+xml" title="The Story of One Platform" href="feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="Dept_it — The Story of One Platform" href="feed-en.xml">
 <link rel="icon" type="image/svg+xml" href="assets/platform-logo.svg">
 <link rel="stylesheet" href="assets/story.css">
 <script>try{var z=localStorage.getItem('kogda-zoom'); if(z) document.documentElement.style.setProperty('--page-zoom', z);}catch(e){}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When everything got on your nerves… — Part 2. Inside the platform", "description": "English version of Part 2 of the story about building a single IT platform.", "inLanguage": "en", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "The Story of One Platform"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part2-en.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Dept_it — Part 2. Inside the platform", "description": "English version of Part 2 of the story about building a single IT platform.", "inLanguage": "en", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "Dept_it — The Story of One Platform"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part2-en.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
 
 </head>
 <body>
 <div class="progress"><span id="progressBar"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="en.html"><img src="assets/platform-logo.svg" alt="Logo"><span class="brand-text"><span class="brand-title">The Story of One Platform</span><span class="brand-handle">@GrigoryevSergey</span></span></a>
+    <div class="brand">
+      <a class="brand-logo" href="en.html" aria-label="Home"><img src="assets/platform-logo.svg" alt="Logo"></a>
+      <span class="brand-text">
+        <span class="brand-line"><a class="brand-title" href="en.html">Dept_it</a><span class="brand-tag">The Story of One Platform</span></span>
+        <a class="brand-handle" href="https://github.com/GrigoryevSergey" target="_blank" rel="noopener" style="color:#d1242f;font-weight:700">by @GrigoryevSergey</a>
+      </span>
+    </div>
     <nav class="site-nav"><a class="nav-link" href="en.html">Home</a><a class="nav-link" href="part1-en.html">Part 1</a><a class="nav-link active" href="part2-en.html">Part 2</a><a class="nav-link" href="part3-en.html">Part 3</a><a class="nav-link" href="index.html">Русский</a><div class="font-controls" role="group" aria-label="Font size">
       <button type="button" class="font-btn" data-font="dec" title="Smaller text">A−</button>
       <button type="button" class="font-btn" data-font="reset" title="Default size">A</button>
@@ -42,7 +48,7 @@
 <div class="wrap page-wrap">
 <div class="pub-layout"><aside class="pub-toc"><div class="toc-title">Contents</div><ol><li><a href="#chapter-1-the-core-sign-in-permissions-and-shared-administration">Chapter 1. The Core: Sign-In, Permissions, and Shared Administration</a></li><li><a href="#chapter-2-network-and-infrastructure">Chapter 2. Network and Infrastructure</a></li><li><a href="#chapter-3-accounts-mail-and-domains">Chapter 3. Accounts, Mail, and Domains</a></li><li><a href="#chapter-4-monitoring-and-auditing">Chapter 4. Monitoring and Auditing</a></li><li><a href="#chapter-5-workstations-and-order">Chapter 5. Workstations and Order</a></li><li><a href="#chapter-6-knowledge-ai-and-a-unified-style">Chapter 6. Knowledge, AI, and a Unified Style</a></li><li><a href="#chapter-7-each-portal-at-a-glance">Chapter 7. Each Portal at a Glance</a></li></ol></aside><div class="pub-main"><article class="story en">
 <h1 id="when-everything-got-on-your-nerves-part-2-inside-the-platform">When everything got on your nerves… — Part 2. Inside the platform</h1>
-<div class="pub-meta"><span>15 December 2026</span><span>≈ 27 min read</span></div>
+<div class="pub-meta"><span>15 December 2026</span><span>≈ 27 min read</span></div><div class="pub-note">Interface screenshots are in Russian — the platform itself is Russian. Diagrams are translated into English.</div>
 <div class="callout note"><div class="callout-title">ℹ️ <strong>A Note for Readers</strong></div><div class="callout-body">The data in examples, tables, and screenshots is simulated (fictional) so as not to violate security policies. Any resemblance to real data is coincidental.</div></div>
 <p><em>A detailed look at the capabilities: the core, RBAC, security, and the 22 portals that work for you.</em></p>
 <p>If Part One is the story of why all of this was needed, then Part Two is a tour of what it turned into. We&#x27;ll go through the platform core first, then through each major portal: what it can do, what problems it solves, how it looks on screen, and why it is designed the way it is.</p>
@@ -207,13 +213,20 @@
 <p>Of course, that&#x27;s not the limit. The platform was conceived as a builder: when a new pain appears, a new module is added, while the core and shared rules stay the same. The main thing is not to forget that value isn&#x27;t in the number of portals but in the fact that each of them removes manual work and makes results verifiable.</p>
 <div class="callout tip"><div class="callout-title">💡 <strong>To be continued</strong></div><div class="callout-body">Part 3. Reliability and Life After Routine: security, backups, recovery, installation, a day with the platform, and the main conclusion of the whole story.</div></div>
 <hr>
-</article><div class="share-row"><span class="share-label">Share:</span><a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/dept_it_platform/part2-en.html&text=When everything got on your nerves… — Part 2. Inside the platform — When everything got on your nerves…" target="_blank" rel="noopener">Telegram</a><a class="share-btn" href="https://vk.com/share.php?url=https://grigoryevsergey.github.io/dept_it_platform/part2-en.html&title=When everything got on your nerves… — Part 2. Inside the platform — When everything got on your nerves…" target="_blank" rel="noopener">VK</a><button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/dept_it_platform/part2-en.html">Copy link</button></div><nav class="prevnext"><a class="pn-btn" href="part1-en.html">← Part 1</a><a class="pn-btn" href="part3-en.html">Part 3 →</a></nav></div></div>
+</article><nav class="prevnext"><a class="pn-btn" href="part1-en.html">← Part 1</a><a class="pn-btn" href="part3-en.html">Part 3 →</a></nav></div></div>
 </div>
 <footer class="site-footer">
-  <div class="wrap footer-author"><a href="https://github.com/GrigoryevSergey">@GrigoryevSergey</a></div>
-  <div class="wrap footer-inner">
-    <span>© 2026 “When everything got on your nerves…” · <a href="LICENSE">CC BY-NC-SA 4.0</a></span>
-    <span><a href="feed-en.xml">RSS</a> · <a href="en.html">Home</a> · <a href="index.html">Русский</a></span>
+  <div class="wrap footer-line">
+    <div class="footer-copy">© 2026 “When everything got on your nerves…” · <a href="LICENSE" title="Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International">License CC BY-NC-SA 4.0</a> · <a href="feed-en.xml" title="RSS feed">RSS feed</a></div>
+    <div class="footer-share-inline">
+      <span class="footer-heading">Share:</span>
+      <div class="footer-share-row">
+        <a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/dept_it_platform/part2-en.html&text=Dept_it%20%E2%80%94%20Part%202.%20Inside%20the%20platform%20%E2%80%94%20Dept_it%20%E2%80%94%20The%20Story%20of%20One%20Platform" target="_blank" rel="noopener">Telegram</a>
+        <a class="share-btn" href="https://wa.me/?text=https%3A%2F%2Fgrigoryevsergey.github.io%2Fdept_it_platform%2Fpart2-en.html%20%E2%80%94%20Dept_it%20%E2%80%94%20Part%202.%20Inside%20the%20platform%20%E2%80%94%20Dept_it%20%E2%80%94%20The%20Story%20of%20One%20Platform" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgrigoryevsergey.github.io%2Fdept_it_platform%2Fpart2-en.html" target="_blank" rel="noopener">LinkedIn</a>
+        <button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/dept_it_platform/part2-en.html">Copy link</button>
+      </div>
+    </div>
   </div>
 </footer>
 <!-- analytics: insert Yandex.Metrika or Plausible code -->

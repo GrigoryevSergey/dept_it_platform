@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>When everything got on your nerves… — Part 3. Reliability and life after routine</title>
+<title>Dept_it — Part 3. Reliability and life after routine</title>
 <meta name="description" content="English version of Part 3 of the story about building a single IT platform.">
 <meta name="author" content="@GrigoryevSergey">
 <meta name="theme-color" content="#d1242f">
@@ -11,27 +11,33 @@
 <link rel="alternate" hreflang="ru" href="https://grigoryevsergey.github.io/dept_it_platform/part3.html"><link rel="alternate" hreflang="en" href="https://grigoryevsergey.github.io/dept_it_platform/part3-en.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="When everything got on your nerves… — Part 3. Reliability and life after routine">
+<meta property="og:title" content="Dept_it — Part 3. Reliability and life after routine">
 <meta property="og:description" content="English version of Part 3 of the story about building a single IT platform.">
 <meta property="og:url" content="https://grigoryevsergey.github.io/dept_it_platform/part3-en.html">
 <meta property="og:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
-<meta property="og:site_name" content="The Story of One Platform">
+<meta property="og:site_name" content="Dept_it — The Story of One Platform">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="When everything got on your nerves… — Part 3. Reliability and life after routine">
+<meta name="twitter:title" content="Dept_it — Part 3. Reliability and life after routine">
 <meta name="twitter:description" content="English version of Part 3 of the story about building a single IT platform.">
 <meta name="twitter:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
-<link rel="alternate" type="application/rss+xml" title="The Story of One Platform" href="feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="Dept_it — The Story of One Platform" href="feed-en.xml">
 <link rel="icon" type="image/svg+xml" href="assets/platform-logo.svg">
 <link rel="stylesheet" href="assets/story.css">
 <script>try{var z=localStorage.getItem('kogda-zoom'); if(z) document.documentElement.style.setProperty('--page-zoom', z);}catch(e){}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When everything got on your nerves… — Part 3. Reliability and life after routine", "description": "English version of Part 3 of the story about building a single IT platform.", "inLanguage": "en", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "The Story of One Platform"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part3-en.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Dept_it — Part 3. Reliability and life after routine", "description": "English version of Part 3 of the story about building a single IT platform.", "inLanguage": "en", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "Dept_it — The Story of One Platform"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part3-en.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
 
 </head>
 <body>
 <div class="progress"><span id="progressBar"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="en.html"><img src="assets/platform-logo.svg" alt="Logo"><span class="brand-text"><span class="brand-title">The Story of One Platform</span><span class="brand-handle">@GrigoryevSergey</span></span></a>
+    <div class="brand">
+      <a class="brand-logo" href="en.html" aria-label="Home"><img src="assets/platform-logo.svg" alt="Logo"></a>
+      <span class="brand-text">
+        <span class="brand-line"><a class="brand-title" href="en.html">Dept_it</a><span class="brand-tag">The Story of One Platform</span></span>
+        <a class="brand-handle" href="https://github.com/GrigoryevSergey" target="_blank" rel="noopener" style="color:#d1242f;font-weight:700">by @GrigoryevSergey</a>
+      </span>
+    </div>
     <nav class="site-nav"><a class="nav-link" href="en.html">Home</a><a class="nav-link" href="part1-en.html">Part 1</a><a class="nav-link" href="part2-en.html">Part 2</a><a class="nav-link active" href="part3-en.html">Part 3</a><a class="nav-link" href="index.html">Русский</a><div class="font-controls" role="group" aria-label="Font size">
       <button type="button" class="font-btn" data-font="dec" title="Smaller text">A−</button>
       <button type="button" class="font-btn" data-font="reset" title="Default size">A</button>
@@ -42,7 +48,7 @@
 <div class="wrap page-wrap">
 <div class="pub-layout"><aside class="pub-toc"><div class="toc-title">Contents</div><ol><li><a href="#chapter-1-a-day-in-the-new-life">Chapter 1. A Day in the New Life</a></li><li><a href="#chapter-2-security-by-default">Chapter 2. Security by Default</a></li><li><a href="#chapter-3-reliability-and-recovery">Chapter 3. Reliability and Recovery</a></li><li><a href="#chapter-4-installation-updates-and-operations">Chapter 4. Installation, Updates, and Operations</a></li><li><a href="#chapter-5-numbers-facts-and-what-i-learned">Chapter 5. Numbers, Facts, and What I Learned</a></li><li><a href="#chapter-6-if-you-recognized-yourself">Chapter 6. If You Recognized Yourself</a></li></ol></aside><div class="pub-main"><article class="story en">
 <h1 id="when-everything-got-on-your-nerves-part-3-reliability-and-life-after-routine">When everything got on your nerves… — Part 3. Reliability and life after routine</h1>
-<div class="pub-meta"><span>15 December 2026</span><span>≈ 14 min read</span></div>
+<div class="pub-meta"><span>15 December 2026</span><span>≈ 14 min read</span></div><div class="pub-note">Interface screenshots are in Russian — the platform itself is Russian. Diagrams are translated into English.</div>
 <div class="callout note"><div class="callout-title">ℹ️ <strong>A Note for Readers</strong></div><div class="callout-body">The data in the examples, tables, and screenshots is simulated (fictional) so as not to violate security policies. Any resemblance to actual data is coincidental.</div></div>
 <p><em>Security, backups, recovery, installation, numbers, and the main takeaway of the whole story.</em></p>
 <p>Any platform is easy to show in a demo and hard to run in production. This third part is about what makes a tool reliable: security, data protection, backups, recovery, installation, updates, and what an ordinary day looks like once there is less routine. And about what to do if you recognized yourself in this story.</p>
@@ -52,18 +58,18 @@
 <hr>
 <h2 id="chapter-1-a-day-in-the-new-life">Chapter 1. A Day in the New Life</h2>
 <p>Let&#x27;s start not with features but with a feeling. What changes when all systems live in one place and some of the routine is handed over to automation? Morning no longer begins with the question, &quot;What did I forget to check?&quot; It begins with a short message that already contains the most important part.</p>
-<figure><img src="screenshots/p3_day.png" alt="A day in the life: from the morning digest to the overnight automation. " loading="lazy"></figure>
+<figure><img src="screenshots/p3_day_en.png" alt="A day in the life: from the morning digest to the overnight automation. " loading="lazy"></figure>
 <p><em>A day in the life: from the morning digest to the overnight automation. </em></p>
 <p>8:50 a.m. — a digest arrives in Telegram. The nightly backups ran, one device didn&#x27;t respond, and two devices have outdated firmware. There&#x27;s no need to open a dozen consoles: the message already contains the gist and a link to the report. At nine — a single login to the main platform. Only the tiles allowed for your permission group are visible. Then the day moves from task to task: review the audit report, respond to a password request, investigate a login event, check what the nightly DLP agent moved, ask the AI assistant about an incident.</p>
 <p>By evening, nobody remembers how many times they had to switch between windows, because there were no switches at all. At night the platform itself captures configurations, checks sources, assembles an archive, and sends the result. This isn&#x27;t a fantasy — it&#x27;s a description of how already-implemented mechanisms work once you enable and configure them.</p>
 <p>Below is a &quot;before&quot; and &quot;after&quot; comparison based on the author&#x27;s estimates. It is not a performance measurement or an efficiency report for any particular organization: the values are given as an illustrative picture of where time usually goes and where it comes back from. All numbers are arbitrary.</p>
-<figure><img src="screenshots/p3_before_after.png" alt="&quot;Before&quot; and &quot;after&quot; comparison: rough estimates of working habits, not a promise of metrics." loading="lazy"></figure>
+<figure><img src="screenshots/p3_before_after_en.png" alt="&quot;Before&quot; and &quot;after&quot; comparison: rough estimates of working habits, not a promise of metrics." loading="lazy"></figure>
 <p><em>&quot;Before&quot; and &quot;after&quot; comparison: rough estimates of working habits, not a promise of metrics.</em></p>
 <div class="callout important"><div class="callout-title">❗ <strong>The Main Change</strong></div><div class="callout-body">What changed wasn&#x27;t the number of buttons but the number of context switches. A person stopped being an &quot;integration bus&quot; between systems and became a specialist who makes decisions again.</div></div>
 <hr>
 <h2 id="chapter-2-security-by-default">Chapter 2. Security by Default</h2>
 <p>A platform with rights over devices, accounts, and logs is a tempting target. That&#x27;s why security was designed not as a set of extra settings &quot;for the paranoid&quot; but as part of the core. Below are the four layers of protection that work together.</p>
-<figure><img src="screenshots/p3_security.png" alt="Four layers of protection: perimeter, access, data, and recovery." loading="lazy"></figure>
+<figure><img src="screenshots/p3_security_en.png" alt="Four layers of protection: perimeter, access, data, and recovery." loading="lazy"></figure>
 <p><em>Four layers of protection: perimeter, access, data, and recovery.</em></p>
 <h3 id="perimeter">Perimeter</h3>
 <p>All requests pass through a controlled entry point: an HttpOnly cookie session, an inactivity timeout, CSRF tokens for forms and APIs, and Helmet security HTTP headers. Login attempt frequency is limited: after a series of failures, an IP is temporarily blocked for 15 minutes. The current build includes a dedicated HTTPS listener with HSTS. This doesn&#x27;t remove the need for proper network segmentation, but it reduces the risk of accidental and simple attacks.</p>
@@ -87,7 +93,7 @@
 <hr>
 <h2 id="chapter-4-installation-updates-and-operations">Chapter 4. Installation, Updates, and Operations</h2>
 <p>The platform is installed on a Windows server via a wizard. There are two distribution variants: Admin_version and Full_version. The wizard offers to choose an installation directory (not Program Files), set the admin user&#x27;s password, specify the HTTP port, and register a Windows service. After installation, the login page opens, and built-in help and initial platform setup are available.</p>
-<figure><img src="screenshots/p3_install.png" alt="Installation and readiness checks: from the Setup wizard to the first login and migration to a new server." loading="lazy"></figure>
+<figure><img src="screenshots/p3_install_en.png" alt="Installation and readiness checks: from the Setup wizard to the first login and migration to a new server." loading="lazy"></figure>
 <p><em>Installation and readiness checks: from the Setup wizard to the first login and migration to a new server.</em></p>
 <p>After installation the database is empty. The administrator enables the needed portals in the registry, creates RBAC groups, assigns users, and configures Telegram and LDAP. The help and initial setup page contain links to the installation guide. If the platform needs to be moved to another server, a documented procedure is used: installation, migration of data and backups, and verification of sections and logins.</p>
 <p>Operations means not only updates but also observability. The logs section shows platform events, the audit log stores administrator actions and logins, healthz answers the question &quot;is the process alive,&quot; and the built-in help explains what to do in typical situations. If something goes wrong, the administrator has not just a log but a clear recovery scenario.</p>
@@ -112,7 +118,7 @@
 <p>I&#x27;ll be honest about the price. These weren&#x27;t sprints or business trips — they were evenings after work, weekends, and sometimes nights. The count isn&#x27;t in weeks but in hundreds of evenings. Things broke in various ways: a corrupted core.enc that once made all accounts &quot;disappear&quot;; silent service hangs where the port is open but HTTP is silent; Cyrillic characters in UNC paths and broken encodings; passwords I had forgotten myself. There were moments when I wanted to wipe everything and start over. But each time, the cause of rework turned out to be not the idea but the rush: wherever I saved time on checks and copies, time came back with interest.</p>
 <h3 id="what-i-would-tell-myself-at-the-beginning">What I Would Tell Myself at the Beginning</h3>
 <ul><li>Don&#x27;t start with architecture — start with one pain you cannot tolerate.</li><li>Write your principles before the code, not after: they are cheaper than any rework.</li><li>Build the first portal around the most painful routine, not the easiest task.</li><li>A backup becomes real only after its first successful restoration.</li><li>Don&#x27;t wait for the perfect moment — it won&#x27;t come; there&#x27;s only tonight, which you can spend on the work.</li></ul>
-<figure><img src="screenshots/p3_cta.png" alt="If the story resonated, let&#x27;s talk. Send me a direct message on GitHub or create an Issue / Discussion in the repository." loading="lazy"></figure>
+<figure><img src="screenshots/p3_cta_en.png" alt="If the story resonated, let&#x27;s talk. Send me a direct message on GitHub or create an Issue / Discussion in the repository." loading="lazy"></figure>
 <p><em>If the story resonated, let&#x27;s talk. Send me a direct message on GitHub or create an Issue / Discussion in the repository.</em></p>
 <p>The goal of this story is not to show &quot;how it should be done&quot; but to convey a simple thing: when you understand what you&#x27;re doing, when you see the architecture — what controls what and where data comes from — and can write a clear technical specification, the result turns out decent. A spec here isn&#x27;t bureaucracy; it&#x27;s a way to agree in advance: what data to collect, from where, at what interval, what counts as an error, and where to send a notification. With a good spec, even a complex system comes together piece by piece.</p>
 <p>And honestly: the platform isn&#x27;t perfect yet. It needs finishing, debugging, and testing — some things break, some call for refactoring, some are waiting their turn. But this is already a process, not a problem: the system has an architecture, logs, tests, and clear points of growth.</p>
@@ -120,13 +126,20 @@
 <p>If the story resonated, if you have questions, ideas, or a desire to take part in improving it — send me a direct message on GitHub or create an Issue / Discussion in the repository. I&#x27;d welcome feedback: what was useful, what&#x27;s missing, and which portals and integrations would be worth adding.</p>
 <p>And last, the most important thing. This story isn&#x27;t about automating everything. It&#x27;s about how the time you free up can be spent on tasks that are truly interesting: architecture, development, people. When it all gets too much, that&#x27;s not a verdict. It&#x27;s a point from which something good sometimes begins.</p>
 <hr>
-</article><div class="share-row"><span class="share-label">Share:</span><a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/dept_it_platform/part3-en.html&text=When everything got on your nerves… — Part 3. Reliability and life after routine — When everything got on your nerves…" target="_blank" rel="noopener">Telegram</a><a class="share-btn" href="https://vk.com/share.php?url=https://grigoryevsergey.github.io/dept_it_platform/part3-en.html&title=When everything got on your nerves… — Part 3. Reliability and life after routine — When everything got on your nerves…" target="_blank" rel="noopener">VK</a><button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/dept_it_platform/part3-en.html">Copy link</button></div><nav class="prevnext"><a class="pn-btn" href="part2-en.html">← Part 2</a><a class="pn-btn" href="en.html">Home →</a></nav></div></div>
+</article><nav class="prevnext"><a class="pn-btn" href="part2-en.html">← Part 2</a><a class="pn-btn" href="en.html">Home →</a></nav></div></div>
 </div>
 <footer class="site-footer">
-  <div class="wrap footer-author"><a href="https://github.com/GrigoryevSergey">@GrigoryevSergey</a></div>
-  <div class="wrap footer-inner">
-    <span>© 2026 “When everything got on your nerves…” · <a href="LICENSE">CC BY-NC-SA 4.0</a></span>
-    <span><a href="feed-en.xml">RSS</a> · <a href="en.html">Home</a> · <a href="index.html">Русский</a></span>
+  <div class="wrap footer-line">
+    <div class="footer-copy">© 2026 “When everything got on your nerves…” · <a href="LICENSE" title="Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International">License CC BY-NC-SA 4.0</a> · <a href="feed-en.xml" title="RSS feed">RSS feed</a></div>
+    <div class="footer-share-inline">
+      <span class="footer-heading">Share:</span>
+      <div class="footer-share-row">
+        <a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/dept_it_platform/part3-en.html&text=Dept_it%20%E2%80%94%20Part%203.%20Reliability%20and%20life%20after%20routine%20%E2%80%94%20Dept_it%20%E2%80%94%20The%20Story%20of%20One%20Platform" target="_blank" rel="noopener">Telegram</a>
+        <a class="share-btn" href="https://wa.me/?text=https%3A%2F%2Fgrigoryevsergey.github.io%2Fdept_it_platform%2Fpart3-en.html%20%E2%80%94%20Dept_it%20%E2%80%94%20Part%203.%20Reliability%20and%20life%20after%20routine%20%E2%80%94%20Dept_it%20%E2%80%94%20The%20Story%20of%20One%20Platform" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgrigoryevsergey.github.io%2Fdept_it_platform%2Fpart3-en.html" target="_blank" rel="noopener">LinkedIn</a>
+        <button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/dept_it_platform/part3-en.html">Copy link</button>
+      </div>
+    </div>
   </div>
 </footer>
 <!-- analytics: insert Yandex.Metrika or Plausible code -->

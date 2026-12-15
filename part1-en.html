@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>When everything got on your nerves… — Part 1. Chaos that got to me</title>
+<title>Dept_it — Part 1. Chaos that got to me</title>
 <meta name="description" content="English version of Part 1 of the story about building a single IT platform.">
 <meta name="author" content="@GrigoryevSergey">
 <meta name="theme-color" content="#d1242f">
@@ -11,27 +11,33 @@
 <link rel="alternate" hreflang="ru" href="https://grigoryevsergey.github.io/dept_it_platform/part1.html"><link rel="alternate" hreflang="en" href="https://grigoryevsergey.github.io/dept_it_platform/part1-en.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="When everything got on your nerves… — Part 1. Chaos that got to me">
+<meta property="og:title" content="Dept_it — Part 1. Chaos that got to me">
 <meta property="og:description" content="English version of Part 1 of the story about building a single IT platform.">
 <meta property="og:url" content="https://grigoryevsergey.github.io/dept_it_platform/part1-en.html">
 <meta property="og:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
-<meta property="og:site_name" content="The Story of One Platform">
+<meta property="og:site_name" content="Dept_it — The Story of One Platform">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="When everything got on your nerves… — Part 1. Chaos that got to me">
+<meta name="twitter:title" content="Dept_it — Part 1. Chaos that got to me">
 <meta name="twitter:description" content="English version of Part 1 of the story about building a single IT platform.">
 <meta name="twitter:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
-<link rel="alternate" type="application/rss+xml" title="The Story of One Platform" href="feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="Dept_it — The Story of One Platform" href="feed-en.xml">
 <link rel="icon" type="image/svg+xml" href="assets/platform-logo.svg">
 <link rel="stylesheet" href="assets/story.css">
 <script>try{var z=localStorage.getItem('kogda-zoom'); if(z) document.documentElement.style.setProperty('--page-zoom', z);}catch(e){}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When everything got on your nerves… — Part 1. Chaos that got to me", "description": "English version of Part 1 of the story about building a single IT platform.", "inLanguage": "en", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "The Story of One Platform"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part1-en.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Dept_it — Part 1. Chaos that got to me", "description": "English version of Part 1 of the story about building a single IT platform.", "inLanguage": "en", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "Dept_it — The Story of One Platform"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part1-en.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
 
 </head>
 <body>
 <div class="progress"><span id="progressBar"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="en.html"><img src="assets/platform-logo.svg" alt="Logo"><span class="brand-text"><span class="brand-title">The Story of One Platform</span><span class="brand-handle">@GrigoryevSergey</span></span></a>
+    <div class="brand">
+      <a class="brand-logo" href="en.html" aria-label="Home"><img src="assets/platform-logo.svg" alt="Logo"></a>
+      <span class="brand-text">
+        <span class="brand-line"><a class="brand-title" href="en.html">Dept_it</a><span class="brand-tag">The Story of One Platform</span></span>
+        <a class="brand-handle" href="https://github.com/GrigoryevSergey" target="_blank" rel="noopener" style="color:#d1242f;font-weight:700">by @GrigoryevSergey</a>
+      </span>
+    </div>
     <nav class="site-nav"><a class="nav-link" href="en.html">Home</a><a class="nav-link active" href="part1-en.html">Part 1</a><a class="nav-link" href="part2-en.html">Part 2</a><a class="nav-link" href="part3-en.html">Part 3</a><a class="nav-link" href="index.html">Русский</a><div class="font-controls" role="group" aria-label="Font size">
       <button type="button" class="font-btn" data-font="dec" title="Smaller text">A−</button>
       <button type="button" class="font-btn" data-font="reset" title="Default size">A</button>
@@ -42,10 +48,11 @@
 <div class="wrap page-wrap">
 <div class="pub-layout"><aside class="pub-toc"><div class="toc-title">Contents</div><ol><li><a href="#chapter-1-the-moment-it-all-got-to-be-too-much">Chapter 1. The Moment It All Got to Be Too Much</a></li><li><a href="#chapter-2-diagnosis-it-s-not-laziness-it-s-architecture">Chapter 2. Diagnosis: It&#x27;s Not Laziness, It&#x27;s Architecture</a></li><li><a href="#chapter-3-principles-that-became-the-foundation">Chapter 3. Principles That Became the Foundation</a></li><li><a href="#chapter-4-the-first-version-how-an-idea-became-code">Chapter 4. The First Version: How an Idea Became Code</a></li><li><a href="#chapter-5-architecture-core-modules-and-external-systems">Chapter 5. Architecture: Core, Modules, and External Systems</a></li><li><a href="#chapter-6-the-first-screen-sign-in-and-home">Chapter 6. The First Screen: Sign-In and Home</a></li><li><a href="#chapter-7-the-first-portal-eltex">Chapter 7. The First Portal: ELTEX</a></li><li><a href="#chapter-8-the-menu-began-to-grow">Chapter 8. The Menu Began to Grow</a></li></ol></aside><div class="pub-main"><article class="story en">
 <h1 id="when-everything-got-on-your-nerves-part-1-chaos-that-got-to-me">When everything got on your nerves… — Part 1. Chaos that got to me</h1>
-<div class="pub-meta"><span>15 December 2026</span><span>≈ 23 min read</span></div>
+<div class="pub-meta"><span>15 December 2026</span><span>≈ 23 min read</span></div><div class="pub-note">Interface screenshots are in Russian — the platform itself is Russian. Diagrams are translated into English.</div>
 <div class="callout note"><div class="callout-title">ℹ️ <strong>A Note for Readers</strong></div><div class="callout-body">The data in the examples, tables, and screenshots are simulated (fictional) so as not to violate security policies. Any resemblance is coincidental.</div></div>
 <p><em>How many different systems, many reports, and many notification streams turned into a single entry point and a unified control center.</em></p>
 <p>This is a story about how ordinary fatigue from routine turned into an idea, and the idea into a platform with twenty-two portals and a powerful control center. There is no ready-made product &quot;out of the box&quot; here, no desire to stand out or to look like a cool specialist—let alone a programmer—and no magic button: only pain, observations, the desire to figure out how to make systems work together, the wish to automate routine tasks, more than seven months behind code (thanks, AI)—and, in the end, the desire to make systems finally start &quot;talking&quot; to one another.</p>
+<p>I called the resulting platform <strong>Dept_it</strong> — after the IT department it was built for. What follows is how it appeared and what appeared inside it.</p>
 <h2 id="part-contents">Part Contents</h2>
 <ol><li>Chapter 1. The Moment It All Got to Be Too Much</li><li>Chapter 2. Diagnosis: It&#x27;s Not Laziness, It&#x27;s Architecture</li><li>Chapter 3. Principles That Became the Foundation</li><li>Chapter 4. The First Version: How an Idea Became Code</li><li>Chapter 5. Architecture: Core, Modules, and External Systems</li><li>Chapter 6. The First Screen: Sign-In and Home</li><li>Chapter 7. The First Portal: ELTEX</li><li>Chapter 8. The Menu Began to Grow</li></ol>
 <p><a href="en.html">← Collection index</a></p>
@@ -58,10 +65,10 @@
 <p>That day I stumbled across an old corporate audit plan drawn up back during the discussion stage. At first glance, an ordinary diagram. In reality, an accurate portrait of that very chaos. Firewall: daily reports on remote access, mobile access, cloud services, attacks, VPN, and file transfers over the web. File server: file creation, deletion, and opening. Antivirus: virus activity, network events, USB media, and device control. A user activity tracking system. A Windows Update server. Logon tracking on computers. And an access control and time-tracking system that records employee arrivals and departures and their workstation usage statistics. On separate lines in the same plan were network management—Eltex switches and MikroTik routers with their configurations and firmware—a security audit system with vulnerabilities and CVEs, a DLP module for searching files by conditions and folders by age, and management of local DNS services with zones and records.</p>
 <p>Many systems. Many reports. Many notification streams—each system with its own address, its own time, its own format, and its own logic. Somewhere an email arrived once a day, somewhere on an event, and somewhere you had to log into a web interface and download a file by hand. Not a single common denominator: no single sign-in, no single device list, no single activity log, no single notification channel.</p>
 <p>The same original map also sketched the initial idea—simpler than the final platform. All systems were supposed to send reports to one mailbox of the IT department supervisor: each in its own format—PDF, TXT, HTML, or Excel—and at its own time, somewhere at 9:00, somewhere ON LINE. From that mailbox the stream was supposed to go into an Audit CRM system. It was the notion of a single collection point: not yet another console, but one entry point for all reports and notifications.</p>
-<figure><img src="screenshots/03_original_idea.png" alt="Original corporate audit map: many systems, a shared supervisor mailbox, and an Audit CRM system. Email addresses and organization names are hidden; the diagram has been reconstructed from the original idea." loading="lazy"></figure>
+<figure><img src="screenshots/03_original_idea_en.png" alt="Original corporate audit map: many systems, a shared supervisor mailbox, and an Audit CRM system. Email addresses and organization names are hidden; the diagram has been reconstructed from the original idea." loading="lazy"></figure>
 <p><em>Original corporate audit map: many systems, a shared supervisor mailbox, and an Audit CRM system. Email addresses and organization names are hidden; the diagram has been reconstructed from the original idea.</em></p>
 <p>The one-mailbox idea was the right first step, but it quickly ran into reality. You still had to open, parse, cross-check, and store the emails and turn them into actions. Systems had different formats, different timing, and some events demanded an immediate response. It became clear that what was needed wasn&#x27;t just a shared mailbox, but a platform that would parse reports itself, show them in one interface, run the necessary checks, and remind you of a problem. That&#x27;s how the original map of &quot;everything into one mailbox&quot; grew into a map of &quot;everything into one platform.&quot;</p>
-<figure><img src="screenshots/03_audit_map.png" alt="Corporate audit map before the platform: many systems, reports, and notification streams. Email addresses and organization names are intentionally not given." loading="lazy"></figure>
+<figure><img src="screenshots/03_audit_map_en.png" alt="Corporate audit map before the platform: many systems, reports, and notification streams. Email addresses and organization names are intentionally not given." loading="lazy"></figure>
 <p><em>Corporate audit map before the platform: many systems, reports, and notification streams. Email addresses and organization names are intentionally not given.</em></p>
 <p>That&#x27;s when the word &quot;chaos&quot; came to mind. Not chaos for chaos&#x27;s sake, but the collision of systems: each lives in its own domain, solves its own task, but the moment you try to assemble the big picture, manual work begins. The same account is duplicated in several places. The same host goes by different names. The same report arrives in three formats. Actions that should run on a schedule are run from memory. And memory, as we know, fails first.</p>
 <p>I formulated a simple question for myself: what should be in place of this map? The answer was almost obvious: one platform. Not &quot;yet another system&quot; but a common layer that collects data, manages actions, and connects systems to one another. That very single entry point from which you can see everything you need and from which you can perform the action you need—without switching context and without hoping you haven&#x27;t forgotten anything.</p>
@@ -99,7 +106,7 @@
 <div class="callout tip"><div class="callout-title">💡 <strong>Why Encrypted Stores Specifically</strong></div><div class="callout-body">The hybrid of &quot;file + encryption + last-good backups&quot; gives you the simplicity of portability and a good level of protection for a small team. There&#x27;s no need to stand up a separate database server, and a backup is just a set of files. At the same time, the contents of the stores can&#x27;t be read without the key.</div></div>
 <hr>
 <h2 id="chapter-5-architecture-core-modules-and-external-systems">Chapter 5. Architecture: Core, Modules, and External Systems</h2>
-<figure><img src="screenshots/04_architecture.png" alt="Platform architecture: clients, core, modular portals, external systems, and encrypted storage." loading="lazy"></figure>
+<figure><img src="screenshots/04_architecture_en.png" alt="Platform architecture: clients, core, modular portals, external systems, and encrypted storage." loading="lazy"></figure>
 <p><em>Platform architecture: clients, core, modular portals, external systems, and encrypted storage.</em></p>
 <p>The architecture is easy to read from top to bottom. At the top are clients: the work browser, the mobile web version, external API clients, and the administration panel. They all come into the core. The core checks the session, permissions, and CSRF token, applies restrictions, and only then passes the request to the right portal. The core is also responsible for the shared layout, themes, menu, log, schedulers, backups, encryption, and notifications.</p>
 <p>Below are the modular portals. Each portal is a separate set of pages and APIs that registers its permissions and uses the core&#x27;s shared services. A portal doesn&#x27;t store data in someone else&#x27;s store or try to draw its own header from scratch. It plugs into the shared shell and follows the shared rules. That&#x27;s exactly why 22 active portals look and behave like parts of one platform rather than a random collection of links.</p>
@@ -139,13 +146,20 @@
 <p>The next part is a detailed tour of every platform module: core and permissions, network and infrastructure, accounts and mail, monitoring and audit, workstations and DLP, knowledge and AI. With descriptions, capabilities, and screens.</p>
 <div class="callout tip"><div class="callout-title">💡 <strong>To Be Continued</strong></div><div class="callout-body">Part 2. Inside the Platform: 22 Portals That Work for You.</div></div>
 <hr>
-</article><div class="share-row"><span class="share-label">Share:</span><a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/dept_it_platform/part1-en.html&text=When everything got on your nerves… — Part 1. Chaos that got to me — When everything got on your nerves…" target="_blank" rel="noopener">Telegram</a><a class="share-btn" href="https://vk.com/share.php?url=https://grigoryevsergey.github.io/dept_it_platform/part1-en.html&title=When everything got on your nerves… — Part 1. Chaos that got to me — When everything got on your nerves…" target="_blank" rel="noopener">VK</a><button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/dept_it_platform/part1-en.html">Copy link</button></div><nav class="prevnext"><a class="pn-btn" href="en.html">← Home</a><a class="pn-btn" href="part2-en.html">Part 2 →</a></nav></div></div>
+</article><nav class="prevnext"><a class="pn-btn" href="en.html">← Home</a><a class="pn-btn" href="part2-en.html">Part 2 →</a></nav></div></div>
 </div>
 <footer class="site-footer">
-  <div class="wrap footer-author"><a href="https://github.com/GrigoryevSergey">@GrigoryevSergey</a></div>
-  <div class="wrap footer-inner">
-    <span>© 2026 “When everything got on your nerves…” · <a href="LICENSE">CC BY-NC-SA 4.0</a></span>
-    <span><a href="feed-en.xml">RSS</a> · <a href="en.html">Home</a> · <a href="index.html">Русский</a></span>
+  <div class="wrap footer-line">
+    <div class="footer-copy">© 2026 “When everything got on your nerves…” · <a href="LICENSE" title="Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International">License CC BY-NC-SA 4.0</a> · <a href="feed-en.xml" title="RSS feed">RSS feed</a></div>
+    <div class="footer-share-inline">
+      <span class="footer-heading">Share:</span>
+      <div class="footer-share-row">
+        <a class="share-btn" href="https://t.me/share/url?url=https://grigoryevsergey.github.io/dept_it_platform/part1-en.html&text=Dept_it%20%E2%80%94%20Part%201.%20Chaos%20that%20got%20to%20me%20%E2%80%94%20Dept_it%20%E2%80%94%20The%20Story%20of%20One%20Platform" target="_blank" rel="noopener">Telegram</a>
+        <a class="share-btn" href="https://wa.me/?text=https%3A%2F%2Fgrigoryevsergey.github.io%2Fdept_it_platform%2Fpart1-en.html%20%E2%80%94%20Dept_it%20%E2%80%94%20Part%201.%20Chaos%20that%20got%20to%20me%20%E2%80%94%20Dept_it%20%E2%80%94%20The%20Story%20of%20One%20Platform" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgrigoryevsergey.github.io%2Fdept_it_platform%2Fpart1-en.html" target="_blank" rel="noopener">LinkedIn</a>
+        <button class="share-btn" type="button" data-copy-link="https://grigoryevsergey.github.io/dept_it_platform/part1-en.html">Copy link</button>
+      </div>
+    </div>
   </div>
 </footer>
 <!-- analytics: insert Yandex.Metrika or Plausible code -->
