@@ -169,3 +169,23 @@
     toc.open = false;
   }
 })();
+
+(function(){
+  var btn = document.querySelector('.menu-toggle');
+  var nav = document.querySelector('.site-nav');
+  var overlay = document.querySelector('.menu-overlay');
+  var closeBtn = document.querySelector('.menu-close');
+  if (!btn || !nav) return;
+  function setMenu(open) {
+    nav.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
+    if (overlay) overlay.classList.toggle('show', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  btn.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
+  if (closeBtn) closeBtn.addEventListener('click', function(){ setMenu(false); });
+  if (overlay) overlay.addEventListener('click', function(){ setMenu(false); });
+  nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setMenu(false); });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 780) setMenu(false); });
+})();
