@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# После публикации замените GrigorSergey и kogda-vse-nadoelo на свои значения:
+Sitemap: https://grigorsergey.github.io/kogda-vse-nadoelo/sitemap.xml
