@@ -276,3 +276,6 @@ body.lightbox-open{overflow:hidden}
   .menu-author a{color:#d1242f;text-decoration:none}
   body.menu-open{overflow:hidden}
 }
+
+.edition-note{display:inline-block;margin:2px 0 12px;padding:5px 10px;border-radius:8px;background:#fff1f2;border:1px solid #f4d5d8;color:#9f1239;font-size:12px;line-height:1.45}
+.new-badge{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:999px;background:#d1242f;color:#fff;font-size:10px;font-weight:800;vertical-align:middle}

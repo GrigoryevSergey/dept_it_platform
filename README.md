@@ -2,6 +2,8 @@
 
 **История создания единой платформы для ИТ отдела.**
 
+**Редакция 2.0:** добавлена техническая глава о NetDevice, ESXi, VM/vCenter, реальные экраны портала и техническая карта всех 22 порталов.
+
 [@GrigoryevSergey](https://github.com/GrigoryevSergey)
 
 Публикация: **https://grigoryevsergey.github.io/dept_it_platform/**
