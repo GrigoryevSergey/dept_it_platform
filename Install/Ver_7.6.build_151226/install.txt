@@ -1,5 +1,23 @@
 Platform Portal — сборка установщиков Ver_7.6.build_151226
 
+СКАЧАТЬ УСТАНОВЩИКИ (файлы больше 25 МБ — через GitHub Releases, а не Upload files):
+
+Release: https://github.com/GrigoryevSergey/dept_it_platform/releases/tag/Ver_7.6.build_151226
+
+Admin_version (~43 МБ):
+https://github.com/GrigoryevSergey/dept_it_platform/releases/download/Ver_7.6.build_151226/PlatformPortalApp-Setup.Admin_version.exe
+
+Full_version (~54 МБ):
+https://github.com/GrigoryevSergey/dept_it_platform/releases/download/Ver_7.6.build_151226/PlatformPortalApp-Setup.Full_version.exe
+
+SHA-256:
+Admin_version: 424f60b24748103bb7ed7c945ad5aaea084f278dcfa955432213dac0c3b51856
+Full_version: b6cea40ce47a97e36f1c05fb471e9897e7c33098b09449ea3483f12691468f12
+
+---
+
+Platform Portal — сборка установщиков Ver_7.6.build_151226
+
 1) Исправленная сборка после 15.12.2026: устранены причины, по которым установленный портал не открывался по 
 http://127.0.0.1:3111/
  (служба уходила в PAUSED).
