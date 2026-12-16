@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dept_it — Часть 2. Внутри платформы</title>
-<meta name="description" content="Редакция 2.0: ядро, RBAC, NetDevice/ESXi/VM, реальные экраны портала, запросы к vCenter и 22 портала.">
+<meta name="description" content="Ядро, RBAC, NetDevice/ESXi/VM, реальные экраны портала, запросы к vCenter и 22 портала.">
 <meta name="author" content="@GrigoryevSergey">
 <meta name="theme-color" content="#d1242f">
 <link rel="canonical" href="https://grigoryevsergey.github.io/dept_it_platform/part2.html">
@@ -12,19 +12,19 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Dept_it — Часть 2. Внутри платформы">
-<meta property="og:description" content="Редакция 2.0: ядро, RBAC, NetDevice/ESXi/VM, реальные экраны портала, запросы к vCenter и 22 портала.">
+<meta property="og:description" content="Ядро, RBAC, NetDevice/ESXi/VM, реальные экраны портала, запросы к vCenter и 22 портала.">
 <meta property="og:url" content="https://grigoryevsergey.github.io/dept_it_platform/part2.html">
 <meta property="og:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
 <meta property="og:site_name" content="Dept_it — История одной платформы">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dept_it — Часть 2. Внутри платформы">
-<meta name="twitter:description" content="Редакция 2.0: ядро, RBAC, NetDevice/ESXi/VM, реальные экраны портала, запросы к vCenter и 22 портала.">
+<meta name="twitter:description" content="Ядро, RBAC, NetDevice/ESXi/VM, реальные экраны портала, запросы к vCenter и 22 портала.">
 <meta name="twitter:image" content="https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png">
 <link rel="alternate" type="application/rss+xml" title="Dept_it — История одной платформы" href="feed.xml">
 <link rel="icon" type="image/svg+xml" href="assets/platform-logo.svg">
 <link rel="stylesheet" href="assets/story.css?v=1797399829">
 <script>try{var z=localStorage.getItem('kogda-zoom'); if(z) document.documentElement.style.setProperty('--page-zoom', z);}catch(e){}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Dept_it — Часть 2. Внутри платформы", "description": "Редакция 2.0: ядро, RBAC, NetDevice/ESXi/VM, реальные экраны портала, запросы к vCenter и 22 портала.", "inLanguage": "ru", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "Dept_it — История одной платформы"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part2.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Dept_it — Часть 2. Внутри платформы", "description": "Ядро, RBAC, NetDevice/ESXi/VM, реальные экраны портала, запросы к vCenter и 22 портала.", "inLanguage": "ru", "author": {"@type": "Person", "name": "@GrigoryevSergey", "url": "https://github.com/GrigoryevSergey"}, "publisher": {"@type": "Organization", "name": "Dept_it — История одной платформы"}, "mainEntityOfPage": "https://grigoryevsergey.github.io/dept_it_platform/part2.html", "image": "https://grigoryevsergey.github.io/dept_it_platform/screenshots/social_preview.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15"}</script>
 
 </head>
 <body>
@@ -59,10 +59,7 @@
 <div class="pub-meta"><span>15 декабря 2026</span></div>
 <div class="callout note"><div class="callout-title">ℹ️ <strong>Примечание для читателей</strong></div><div class="callout-body">Данные в примерах, таблицах и скриншотах — смоделированные (вымышленные), чтобы не нарушать политики ИБ. Совпадения случайны.</div></div>
 <p><em>Подробный разбор возможностей: ядро, RBAC, безопасность и 22 портала, которые работают за вас.</em></p>
-<p><em>Редакция 2.0: добавлена техническая глава о NetDevice, ESXi, VM и vCenter, а также реальные экраны портала (демо-данные обезличены).</em></p>
 <p>Если первая часть — это история о том, зачем всё это было нужно, то вторая — экскурсия по тому, что получилось. Мы пройдём по ядру платформы, затем по каждому крупному порталу: что он умеет, какие задачи решает, как выглядит на экране и почему устроен именно так.</p>
-<h2 id="содержание-части">Содержание части</h2>
-<ol><li>Глава 1. Ядро: вход, права и общее администрирование</li><li>Глава 2. Сеть и инфраструктура</li><li>Глава 3. Учётные записи, почта и домены</li><li>Глава 4. Мониторинг и аудит</li><li>Глава 5. Рабочие места и порядок</li><li>Глава 6. Знания, AI и единый стиль</li><li>Глава 7. Технический разрез: запросы, стойки, ESXi и VM</li><li>Глава 8. Глобальные настройки платформы</li><li>Глава 9. Коротко о каждом портале</li></ol>
 <p><a href="index.html">← Оглавление сборника</a></p>
 <hr>
 <h2 id="глава-1-ядро-вход-права-и-общее-администрирование">Глава 1. Ядро: вход, права и общее администрирование</h2>
@@ -216,7 +213,7 @@
 <p>Отдельно стоит сказать про справку. Она встроена в платформу, открывается по праву core.help и описывает каждый раздел тем же языком, что и интерфейс: поля, кнопки, шаги, ограничения, права доступа. Рядом с описанием — схема экрана. Справка обновляется вместе с изменениями интерфейса — это дисциплина, которая помогает не только новым сотрудникам, но и самому автору через месяц после релиза.</p>
 <hr>
 <h2 id="глава-7-технический-разрез-запросы-стойки-esxi-и-vm">Глава 7. Технический разрез: запросы, стойки, ESXi и VM</h2>
-<p><em>Редакция 2.0. Здесь — техническая часть без лирики: путь запроса, модель объектов, реальные экраны NetDevice, ESXi и VM-ADM и ограничения выбранных решений. Скриншоты сняты с работающего демо-стенда платформы: имена, адреса и метрики обезличены, интерфейс — настоящий.</em></p>
+<p><em>Здесь — техническая часть без лирики: путь запроса, модель объектов, реальные экраны NetDevice, ESXi и VM-ADM и ограничения выбранных решений. Скриншоты сняты с работающего демо-стенда платформы: имена, адреса и метрики обезличены, интерфейс — настоящий.</em></p>
 <h3 id="7-1-как-проходит-запрос">7.1. Как проходит запрос</h3>
 <p>Любая страница платформы — это обычный HTTP-запрос к Node.js/Express. Браузер не получает прямой доступ к устройствам, vCenter или файловым хранилищам: он общается только с ядром платформы, а ядро уже решает, что и куда отправить.</p>
 <p>Упрощённая цепочка:</p>

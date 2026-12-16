@@ -59,10 +59,7 @@
 <div class="pub-meta"><span>15 December 2026</span></div><div class="pub-note">Interface screenshots are in Russian — the platform itself is Russian. Diagrams are translated into English.</div>
 <div class="callout note"><div class="callout-title">ℹ️ <strong>A Note for Readers</strong></div><div class="callout-body">The data in examples, tables, and screenshots is simulated (fictional) so as not to violate security policies. Any resemblance to real data is coincidental.</div></div>
 <p><em>A detailed look at the capabilities: the core, RBAC, security, and the 22 portals that work for you.</em></p>
-<p><em>Edition 2.0: a technical chapter on NetDevice, ESXi, VM and vCenter has been added, together with real portal screenshots (demo data anonymized).</em></p>
 <p>If Part One is the story of why all of this was needed, then Part Two is a tour of what it turned into. We&#x27;ll go through the platform core first, then through each major portal: what it can do, what problems it solves, how it looks on screen, and why it is designed the way it is.</p>
-<h2 id="contents-of-this-part">Contents of This Part</h2>
-<ol><li>Chapter 1. The Core: Sign-In, Permissions, and Shared Administration</li><li>Chapter 2. Network and Infrastructure</li><li>Chapter 3. Accounts, Mail, and Domains</li><li>Chapter 4. Monitoring and Auditing</li><li>Chapter 5. Workstations and Order</li><li>Chapter 6. Knowledge, AI, and a Unified Style</li><li>Chapter 7. Technical Deep Dive: Requests, Racks, ESXi, and VMs</li><li>Chapter 8. Platform-Wide Settings</li><li>Chapter 9. Each Portal at a Glance</li></ol>
 <p><a href="en.html">← Collection index</a></p>
 <hr>
 <h2 id="chapter-1-the-core-sign-in-permissions-and-shared-administration">Chapter 1. The Core: Sign-In, Permissions, and Shared Administration</h2>
@@ -216,7 +213,7 @@
 <p>A separate word about the help. It&#x27;s built into the platform, opened via the core.help permission, and describes each section in the same language as the interface: fields, buttons, steps, limitations, access rights. Next to the description is a screen diagram. Help is updated along with interface changes—a discipline that helps not only new employees but the author himself a month after release.</p>
 <hr>
 <h2 id="chapter-7-technical-deep-dive-requests-racks-esxi-and-vms">Chapter 7. Technical Deep Dive: Requests, Racks, ESXi, and VMs</h2>
-<p><em>Edition 2.0. Here is the technical part with no fluff: the request path, the object model, real screens from NetDevice, ESXi, and VM-ADM, and the limitations of the chosen solutions. The screenshots were taken from a running demo installation of the platform: names, addresses, and metrics are anonymized; the interface is real.</em></p>
+<p><em>Here is the technical part with no fluff: the request path, the object model, real screens from NetDevice, ESXi, and VM-ADM, and the limitations of the chosen solutions. The screenshots were taken from a running demo installation of the platform: names, addresses, and metrics are anonymized; the interface is real.</em></p>
 <h3 id="7-1-how-a-request-travels">7.1. How a Request Travels</h3>
 <p>Every platform page is an ordinary HTTP request to Node.js/Express. The browser gets no direct access to devices, vCenter, or file stores: it talks only to the platform core, and the core decides what to send where.</p>
 <p>The simplified chain:</p>
